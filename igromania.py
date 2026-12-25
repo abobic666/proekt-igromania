@@ -31,9 +31,9 @@ with open("img/igromania.png", "wb") as my_file:
 telegram_token = "9179848011:AAHrt4bOwuEsG1gc9VO_xW5S5IDvbD_Ua2s"
 id_channel = "@abobic666"
 text = f"*{last_news_headline}*\n\n[Ссылка на источник]({source_url})"
-with open("last_post.txt", "r", encoding="cp1251") as my_file:  
+with open("last_igromania_post.txt", "r", encoding="utf8") as my_file:  
   file_contents = my_file.read()
 if file_contents != text:
-    with open("last_post.txt", "w", encoding="cp1251") as my_file:
+    with open("last_igromania_post.txt", "w", encoding="utf8") as my_file:
         my_file.write(text)
     send_photo (telegram_token, id_channel, "img/igromania.png", text)
